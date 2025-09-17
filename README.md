@@ -37,8 +37,8 @@ J --> L[Insert Opportunities for New Accounts]
 
 ## Requirements
 
-- Python 3.0 +
-- Apache Airflow +
+- Python 
+- Apache Airflow 3.0 +
 - Astro CLI
 - Python libraries: pandas, numpy, requests, facebook_business, simple_salesforce
 
