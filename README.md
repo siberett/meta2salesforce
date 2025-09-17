@@ -43,11 +43,6 @@ J --> L[Insert Opportunities for New Accounts]
 - Python libraries: pandas, numpy, requests, facebook_business, simple_salesforce
 
 ## Setup
-
-Clone the repository and install dependencies:
-git clone https://github.com/your-username/lead-automation-mvp.git  
-cd lead-automation-mvp
-
 Set the following Airflow Variables:
 
 - meta_app_id
