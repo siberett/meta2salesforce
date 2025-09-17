@@ -1,0 +1,8 @@
+--- include path
+    '/usr/local/airflow/include/variables/meta_variables.json'
+
+--- Variables
+airflow variables set <KEY> <VALUE>
+airflow variables import /usr/local/airflow/include/variables/meta_variables.json
+airflow variables import /usr/local/airflow/include/variables/salesforce_variables.json
+
